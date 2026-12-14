@@ -131,12 +131,61 @@ print(materials)
 # CLEAR REMOVE ALL ITEMS FROM THE LIST, LEAVING THE LIST EXISTING
 
 equipment = ["Laptop", "Mouse", "Keyboard", "Monitor", "Printer"]
-
 equipment.clear()
 print(equipment)
 
 #SLICING HELPS WITH EXTRACTING A CERTAIN PORTION OF A LSIT
 # STRUCTURE: LIST_NAME[START:STOP]
+
+# EXERCISE 1
+products = ["Laptop", "Mouse", "Keyboard", "Monitor", "Printer"]
+print(products[1:4])
+
+#EXERCISE 2
+products = ["Laptop", "Mouse", "Keyboard", "Monitor", "Printer"]
+print(products[-3:])
+
+#SLICING WITH A STOP
+products = ["Laptop", "Mouse", "Keyboard", "Monitor", "Printer"]
+print(products[0:5:2])
+
+# EXERCISE 
+# products = ["Laptop", "Mouse", "Keyboard", "Monitor", "Printer", "Router"]
+# Exercise 1
+# Write code to print:
+# - Mouse
+# - Keyboard
+# - Monitor
+# Use slicing.
+# Exercise 2
+# Write code to print:
+#- Laptop
+# - Keyboard
+# - Printer
+# Use slicing with a step.
+# Exercise 3
+# Write code to print the last three items in the list using negative indexing and slicing
+
+products = ["Laptop", "Mouse", "Keyboard", "Monitor", "Printer", "Router"]
+print(products[1:4])
+
+products = ["Laptop", "Mouse", "Keyboard", "Monitor", "Printer", "Router"]
+print(products[0:5:2])
+
+products = ["Laptop", "Mouse", "Keyboard", "Monitor", "Printer", "Router"]
+print(products[-3:])
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
